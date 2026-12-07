@@ -85,18 +85,27 @@
 
 /* --------------------------------------------------------------------------
    2c. FOOTER — LOGO
-   Base gives the mark width:200px/height:44px with object-fit:cover, which a
-   later layer narrows to 128px. The 669x373 source was therefore cropped to a
-   128x44 slot, showing only a sliver of the logo. Fit it instead of cropping.
+   The logo is a circular badge with a transparent background, so it should
+   sit plainly in the column (top-aligned with the other footer headings)
+   rather than boxed in a card. Clear the earlier card styling entirely.
    -------------------------------------------------------------------------- */
+
+.vl-footer4-section-area .footer-description-area {
+  display: flex;
+  align-items: flex-start;
+}
 
 .vl-footer4-section-area .footer-description-area img {
   width: auto;
   height: auto;
-  max-width: 190px;
-  max-height: 78px;
+  max-width: 140px;
+  max-height: 140px;
   object-fit: contain;
-  padding: 10px 14px;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
 }
 
 /* Trim the 100px spacer above the copyright rule. */

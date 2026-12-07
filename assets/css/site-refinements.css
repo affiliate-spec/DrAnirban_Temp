@@ -16,14 +16,13 @@
 
 /* --------------------------------------------------------------------------
    1. FOOTER — COLUMN ALIGNMENT
-   "Specialist Services" wrapped to two lines at 24px/24px, pushing that
-   column's rule and list ~26px below "Quick Links" and "Contact Us".
-   Reclaim column width from the oversized left padding and set the heading
-   on a single line so all three columns start on the same baseline.
+   All four footer columns are now equal-width (col-lg-3), so the base
+   template's 60px/30px left padding on these two columns is cleared to let
+   Bootstrap's equal gutter give every column the same left/right spacing.
    -------------------------------------------------------------------------- */
 
 .vl-footer4-section-area .footer-widget-area.foot-padding1 {
-  padding-left: 24px;
+  padding-left: 0;
 }
 
 .vl-footer4-section-area .footer-widget-area.foot-padding2 {
